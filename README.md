@@ -1,4 +1,4 @@
-# CobbleSpawnAlert Reforged
+# Ball Enhancer
 
 Choose your language / Choisissez votre langue
 
@@ -9,7 +9,7 @@ Choose your language / Choisissez votre langue
 
 - [Issues]()
 - [Changelog Fabric]()
-- [Changelog Neoforge]()
+- [Changelog Neoforge]() WIP
 - [Discord](https://discord.gg/NsNGDKxrYr)
 
 ## Important
