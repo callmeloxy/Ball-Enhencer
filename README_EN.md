@@ -1,4 +1,20 @@
+# Ball Enhancer
 
+Cobblemon addon adding enhanced Poké Ball variants with configurable catch rate bonuses and penalties.
+
+## Overview
+
+Ball Enhancer is a utility addon designed to expand the Poké Ball experience in Cobblemon with enhanced ball variants, configurable catch rate modifiers, and additional quality-of-life behavior for custom ball handling.
+
+## Features
+
+- Enhanced Poké Ball variants
+- Configurable catch rate bonuses
+- Configurable catch rate penalties
+- Special behavior for penalty ball variants
+- Ball information tooltips
+- Support for Minecraft `1.21.1`
+- Development targeting `Fabric`
 
 ## Public Repository Purpose
 
