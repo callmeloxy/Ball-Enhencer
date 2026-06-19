@@ -1,5 +1,40 @@
 # Changelog
 
+## 1.0.1
+
+### Summary
+
+Recipe consistency update for Ball++ and Ball-- variants, with added support for Honor Ball recipes.
+
+### Fixed
+
+- Fixed Great Ball++ and Great Ball-- recipes to better match the base Great Ball recipe
+- Fixed Ultra Ball++ and Ultra Ball-- recipes to better match the base Ultra Ball recipe
+- Fixed incorrect material usage in some Ball++ and Ball-- recipes
+
+### Added
+
+- Added crafting recipes for Honor Ball++
+- Added crafting recipes for Honor Ball--
+- Added alternative Honor Ball++ recipes using regular Honor Balls and a White Apricorn
+- Added alternative Honor Ball-- recipes using regular Honor Balls and a White Apricorn
+
+### Improved
+
+- Improved recipe consistency across Ball++ and Ball-- variants
+- Improved recipe material logic:
+  - Poké Ball uses Copper
+  - Great Ball uses Iron
+  - Ultra Ball uses Gold
+  - Honor Ball uses Copper
+- Improved Ball++ recipes by using material blocks
+- Improved Ball-- recipes by using the matching base material items
+
+### Notes
+
+- This update does not change the behavior of Ball++ or Ball-- items
+- This update only adjusts recipes and adds the missing Honor Ball variants
+
 ## 1.0.0
 
 ### Summary
@@ -22,9 +57,9 @@ Initial release of Ball Enhancer, a Cobblemon addon adding enhanced Poké Ball v
 - Added catch-rate tooltip in the Cobblemon style
 - Added `/be info` command
 - Added `/be reload` command
-- Added a login message explaining Penalty Ball behavior
+- Added login message explaining Penalty Ball behavior
 - Added English and French translations
-- Added a default config file
+- Added default config file
 
 ### Notes
 
