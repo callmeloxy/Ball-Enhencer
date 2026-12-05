@@ -9,7 +9,7 @@ Choose your language / Choisissez votre langue
 
 - [Issues]()
 - [Changelog Fabric](https://github.com/callmeloxy/Ball-Enhencer/blob/main/fabric/CHANGELOG.md)
-- [Changelog Neoforge]() WIP
+- [Changelog Neoforge](https://github.com/callmeloxy/Ball-Enhencer/blob/main/neoforge/CHANGELOG.md)
 - [Discord](https://discord.gg/NsNGDKxrYr)
 
 ## Important
